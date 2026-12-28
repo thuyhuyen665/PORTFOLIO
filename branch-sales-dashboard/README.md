@@ -1,4 +1,4 @@
-# Dashboard kinh doanh theo chi nhánh (Data Explorers 2025)
+# Dashboard kinh doanh theo chi nhánh
 
 Dự án làm theo nhóm.
 
