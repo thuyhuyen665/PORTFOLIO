@@ -3,21 +3,36 @@
 Dự án làm theo nhóm.
 
 ## Bài toán
-Theo dõi hiệu quả bán hàng theo sản phẩm, khách hàng, khu vực và đơn hàng.
+
+Theo dõi doanh thu, lợi nhuận và KPI của 3 chi nhánh: Hà Nội, Đà Nẵng, TP.HCM.
 
 ## Dữ liệu
-9.994 dòng bán hàng, giai đoạn 2014–2017.
+Dữ liệu sử dụng trong bài dự thi: 9.810 dòng bán hàng năm 2024.
+Đơn vị: đồng (VND). Các số "khoảng" trong tài liệu đã được làm tròn.
+## Phân tích và công cụ
 
-## Nội dung phân tích
-Hơn 20 measure DAX; phân tích Cohort; phân loại ABC (Pareto); mô phỏng kịch bản lợi nhuận.
+Power BI, Power Query, DAX. Gồm: báo cáo doanh thu, khách hàng (RFM, Cohort), đơn hàng, hiệu suất bán hàng và dự báo.
+
+## Một số measure tiêu biểu:
+
+DAX
+Biên lợi nhuận = DIVIDE([Lợi nhuận gộp], [Tổng doanh thu], 0) * 100
+
+Giá trị đơn hàng trung bình = DIVIDE([Tổng Doanh Thu], [Tổng số đơn hàng], 0)
+
+Doanh thu sau giảm gia =
+    SUM('Bảng 4 (Dữ liệu bán hàng)'[Doanh thu])
+    * (1 - SELECTEDVALUE('Tỉ lệ giảm giá'[Tỉ lệ giảm giá], 0))
+
+## Dự báo 2025: 
+Tính năng Forecast có sẵn của Power BI, dự báo 12 tháng từ 12 tháng dữ liệu, khoảng tin cậy 95%. Chưa đánh giá sai số, và một năm dữ liệu chưa đủ để xác định tính mùa vụ, nên chỉ mang tính tham khảo.
 
 ## Kết quả chính
-- Tổng doanh thu khoảng 2,30 triệu USD, lợi nhuận 286 nghìn USD (biên khoảng 12,5%).
-- Khu vực West có doanh thu và lợi nhuận cao nhất.
-- Tables, Bookcases và Supplies đang lỗ; lỗ nhiều nhất là Tables (khoảng 17,7 nghìn USD).
-- Các giao dịch giảm giá trên 20% lỗ tổng cộng khoảng 135 nghìn USD.
+Doanh thu năm 2024 khoảng 1.034 tỷ đồng, đạt khoảng 99,4% KPI năm (1.040 tỷ).
+Ba chi nhánh đóng góp gần bằng nhau; TP.HCM cao nhất (khoảng 352 tỷ, 34%).
+Phần mềm chiếm khoảng 55% doanh thu, Phụ kiện khoảng 28%.
 
-**Đề xuất:** rà soát chính sách giảm giá trên 20% và giá bán nhóm Tables.
+## Đề xuất: theo dõi mức độ phụ thuộc vào nhóm Phần mềm (hơn một nửa doanh thu).
 
 ## Hình ảnh dashboard
 
