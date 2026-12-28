@@ -1,6 +1,6 @@
 # Trần Thị Thúy Huyền – Data Analyst Portfolio
 
-Sinh viên ngành chuyên ngành Phân tích dữ liệu trong kinh doanh, Trường Đại học Thương mại.
+Sinh viên năm 4 chuyên ngành Phân tích dữ liệu trong kinh doanh, Trường Đại học Thương mại.
 
 **Liên hệ:** thuyhuyen665@gmail.com
 
