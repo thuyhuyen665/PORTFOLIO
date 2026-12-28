@@ -3,7 +3,7 @@
 Dự án làm theo nhóm.
 
 ## Bài toán
-Theo dõi doanh thu, lợi nhuận và KPI tại Hà Nội, Đà Nẵng, TP.HCM.
+Theo dõi doanh thu, lợi nhuận và KPI tại 3 nhóm cửa hàng tại Hà Nội, Đà Nẵng, TP.HCM.
 
 ## Dữ liệu
 9.810 dòng bán hàng năm 2024.
