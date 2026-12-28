@@ -8,7 +8,7 @@ Theo dõi doanh thu, lợi nhuận và KPI của 3 chi nhánh: Hà Nội, Đà N
 
 ## Dữ liệu
 Dữ liệu sử dụng trong bài dự thi: 9.810 dòng bán hàng năm 2024.
-Đơn vị: đồng (VND). Các số "khoảng" trong tài liệu đã được làm tròn.
+Đơn vị: đồng (VND). 
 ## Phân tích và công cụ
 
 Power BI, Power Query, DAX. Gồm: báo cáo doanh thu, khách hàng (RFM, Cohort), đơn hàng, hiệu suất bán hàng và dự báo.
