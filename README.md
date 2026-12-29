@@ -1,4 +1,4 @@
-# Trần Thị Thúy Huyền – Portfolio
+# Trần Thị Thúy Huyền
 
 Sinh viên ngành Phân tích dữ liệu trong kinh doanh, Trường Đại học Thương mại. Định hướng Business Analyst trong lĩnh vực công nghệ ngân hàng.
 
